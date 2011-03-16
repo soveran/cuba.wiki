@@ -1,21 +1,21 @@
-Welcome to the cuba wiki!
+Welcome to the Cuba wiki!
 
 ## Testing
 
-Example of integration testing a simple Cuba application in `app.rb` with cutest and capybara:
+Example of integration testing a simple Cuba application in `app.rb` with Cutest and Capybara:
 
 `app_test.rb`
+
 ```ruby
-require "cutest"
-require "capybara/dsl"
+require "cuba/test"
 require "app"
 
-Capybara.app = Cuba
-extend Capybara
+scope do
+  test "Homepage" do
+    visit "/"
 
-test "should display hello world" do
-  visit "/"
-  assert has_content?("Hello World")
+    assert has_content?("Hello world!")
+  end
 end
 ```
 
