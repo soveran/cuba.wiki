@@ -19,4 +19,4 @@ test "should display hello world" do
 end
 ```
 
-Run with `cutest app_test.rb`
+Run via `cutest app_test.rb`
