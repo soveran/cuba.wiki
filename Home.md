@@ -1,22 +1,21 @@
-Welcome to the Cuba wiki!
+# Cuba
 
-## Testing
+![Cuba!](https://camo.githubusercontent.com/8df382f3e55b4e4b2837e45d99178b0f7835787a/687474703a2f2f6661726d332e7374617469632e666c69636b722e636f6d2f323631392f343033323130333039375f383332346336666563662e6a7067)
 
-Example of integration testing a simple Cuba application in `app.rb` with Cutest and Capybara:
+Cuba is a microframework for web development in Ruby. Our official website is at [cuba.is](http://cuba.is), and we provide help via IRC at #cuba.rb on freenode.
 
-`app_test.rb`
+## Who is using Cuba?
 
-```ruby
-require "cuba/test"
-require "app"
+The following companies offer professional web development with Cuba:
 
-scope do
-  test "Homepage" do
-    visit "/"
+* [13floor][13floor]
+* [Citrusbyte][citrusbyte]
+* [Harmoni][harmoni]
 
-    assert has_content?("Hello world!")
-  end
-end
-```
+Some websites developed with Cuba:
 
-Run via `cutest app_test.rb`
+* [AT&T M2X](https://m2x.att.com/)
+* [API Mission Control](http://apimissioncontrol.com/)
+* [Educabilia](http://educabilia.com/)
+* [openredis](https://openredis.com/)
+
