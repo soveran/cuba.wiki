@@ -8,9 +8,9 @@ Cuba is a microframework for web development in Ruby. Our official website is at
 
 The following companies offer professional web development with Cuba:
 
-* [13floor][13floor]
-* [Citrusbyte][citrusbyte]
-* [Harmoni][harmoni]
+* [13floor](http://13floor.org/)
+* [Citrusbyte](http://citrusbyte.com/)
+* [Harmoni](http://harmoni.io/)
 
 Some websites developed with Cuba:
 
