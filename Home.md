@@ -17,7 +17,10 @@ Some websites developed with Cuba:
 * [API Mission Control](http://apimissioncontrol.com/)
 * [AT&T M2X](https://m2x.att.com/)
 * [Educabilia](http://educabilia.com/)
-* [GoodUI Improve](http://improve.goodui.org/)
+* [GoodUI.org Improve](http://improve.goodui.org/)
+* [Flat World Online University](http://learn.flatworld.com/) from FlatWorldKnowledge.com
+* [Score Revolution](http://scorerevolution.com/)
+* [Vydia](http://vydia.com/)
 * [openredis](https://openredis.com/)
 * [redis.io](http://redis.io/)
 
