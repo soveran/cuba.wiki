@@ -18,7 +18,7 @@ Some websites developed with Cuba:
 * [AT&T M2X](https://m2x.att.com/)
 * [Educabilia](http://educabilia.com/)
 * [GoodUI.org Improve](http://improve.goodui.org/)
-* [Flat World Online University](http://learn.flatworld.com/) from FlatWorldKnowledge.com
+* [Flat World Online University](http://learn.flatworld.com/) from [Flat World Knowledge](FlatWorldKnowledge.com)
 * [Score Revolution](http://scorerevolution.com/)
 * [Vydia](http://vydia.com/)
 * [openredis](https://openredis.com/)
