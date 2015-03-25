@@ -24,3 +24,4 @@ Some websites developed with Cuba:
 * [openredis](https://openredis.com/)
 * [redis.io](http://redis.io/)
 * [Poxy](http://poxy.ws/)
+* [CloudMemory](http://cloudmemory.is/)
