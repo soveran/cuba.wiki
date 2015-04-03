@@ -26,3 +26,10 @@ Some websites developed with Cuba:
 * [Poxy](http://poxy.ws/)
 * [CloudMemory](http://cloudmemory.is/)
 * [QuillContent](http://quillcontent.com)
+
+## Articles mentioning Cuba
+
+* [Life Beyond Rails](https://blog.engineyard.com/2015/life-beyond-rails-brief-look-alternate-web-frameworks-ruby)
+* [Ruby Microframeworks Round-up](http://www.sitepoint.com/ruby-microframeworks-round/)
+* [Ruby Microframeworks: Cuba and Camping](http://www.sitepoint.com/ruby-microframeworks-camping-and-cuba/)
+* [12 Small Ruby Frameworks](http://codecondo.com/12-small-ruby-frameworks/)
