@@ -33,3 +33,4 @@ Some websites developed with Cuba:
 * [Ruby Microframeworks Round-up](http://www.sitepoint.com/ruby-microframeworks-round/)
 * [Ruby Microframeworks: Cuba and Camping](http://www.sitepoint.com/ruby-microframeworks-camping-and-cuba/)
 * [12 Small Ruby Frameworks](http://codecondo.com/12-small-ruby-frameworks/)
+* [Ruby Web Benchmark Report](http://www.madebymarket.com/blog/dev/ruby-web-benchmark-report.html)
