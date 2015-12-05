@@ -10,7 +10,6 @@ The following companies offer professional web development with Cuba:
 
 * [13Floor](http://13floor.org/)
 * [Citrusbyte](http://citrusbyte.com/)
-* [Harmoni](http://harmoni.io/)
 
 Some websites developed with Cuba:
 
