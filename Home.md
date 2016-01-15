@@ -26,6 +26,7 @@ Some websites developed with Cuba:
 * [Poxy](http://poxy.ws/)
 * [CloudMemory](http://cloudmemory.is/)
 * [QuillContent](http://quillcontent.com)
+* [Chefs Feed](http://chefsfeed.com/)
 
 ## Articles mentioning Cuba
 
