@@ -30,6 +30,11 @@ Some websites developed with Cuba:
 
 ## Articles mentioning Cuba
 
+* [A Survey of Non-Rails Frameworks in Ruby](http://blog.codeship.com/a-survey-of-non-rails-frameworks-in-ruby-cuba-sinatra-padrino-lotus/?utm_source=twitter&utm_medium=tweet&utm_campaign=edgar_blog_ruby)
+* [Use React Today in Ruby by Heading to Cuba](https://www.sitepoint.com/use-react-today-in-ruby-by-heading-to-cuba/)
+* [Small web apps with Cuba, part I](https://codepicnic.com/posts/small-web-apps-with-cuba-i-a8f15eda80c50adb0e71943adc8015cf)
+* [Small web apps with Cuba, part II](https://codepicnic.com/posts/small-web-apps-with-cuba-ii-37a749d808e46495a8da1e5352d03cae)
+* [Ruby, the minimal way](https://medium.com/@gtziligkakis/talking-webdev-ruby-the-minimal-way-b10f63049045#.tn2bpgq9m)
 * [Life Beyond Rails](https://blog.engineyard.com/2015/life-beyond-rails-brief-look-alternate-web-frameworks-ruby)
 * [Ruby Microframeworks Round-up](http://www.sitepoint.com/ruby-microframeworks-round/)
 * [Ruby Microframeworks: Cuba and Camping](http://www.sitepoint.com/ruby-microframeworks-camping-and-cuba/)
