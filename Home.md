@@ -27,6 +27,7 @@ Some websites developed with Cuba:
 * [CloudMemory](http://cloudmemory.is/)
 * [QuillContent](http://quillcontent.com)
 * [Chefs Feed](http://chefsfeed.com/)
+* [Placewire](https://placewire.co/)
 
 ## Articles mentioning Cuba
 
