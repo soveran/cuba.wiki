@@ -1,3 +1,3 @@
 * [Get the gem!](http://rubygems.org/gems/cuba)
 * [Check the repository](https://github.com/soveran/cuba)
-* [Documentation](http://soveran.github.com/cuba)
+* [Documentation](http://soveran.github.io/cuba)
